@@ -68,8 +68,17 @@ public class EscapeRoom
       /* TODO: get all the commands working */
 	  /* Your code here */
 		System.out.print("Enter a command: "); //prompts user to enter a command
-		String command = in.nextLine().trim().toLowerCase(); 
-    
+		String command = in.nextLine().trim().toLowerCase(); //reads, trims, and lowercases the user input
+
+		if (command.equals("help") || command.equals("?")) //displays valid commands
+		{
+			System.out.println("The valid commands are:"); //prints the header before the list of valid commands
+			for (String cmd: validCommands) //loops through the valid command string
+			{
+				System.out.println("  " + cmd); //prints a single valid command
+			}
+		}
+
       
     }
 
