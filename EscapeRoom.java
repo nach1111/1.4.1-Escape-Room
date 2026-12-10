@@ -67,6 +67,8 @@ public class EscapeRoom
     {
       /* TODO: get all the commands working */
 	  /* Your code here */
+		System.out.print("Enter a command: "); //prompts user to enter a command
+		String command = in.nextLine().trim().toLowerCase(); 
     
       
     }
