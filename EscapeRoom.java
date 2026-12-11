@@ -88,7 +88,7 @@ public class EscapeRoom
 			}
 			score += game.movePlayer (px.py); 
 		}
-		else if (command.equals("left") || command.equals("l"))
+		else if (command.equals("left") || command.equals("l")) //lets user move left
 		{
 			px = -m;
 			py = 0;
@@ -98,7 +98,7 @@ public class EscapeRoom
 			}
 			score += game.movePlayer(px,py);
 		}
-		else if (command.equals("up") || command.equals("u"))
+		else if (command.equals("up") || command.equals("u")) //lets user move up
 		{
 			px = 0;
 			py = -m;
@@ -108,7 +108,7 @@ public class EscapeRoom
 			}
 			score += game.movePlayer(px,py);
 		}
-		else if (command.equals("down") || command.equals("d"))
+		else if (command.equals("down") || command.equals("d")) //lets user move down
 		{
 			px = 0;
 			py = m;
@@ -118,7 +118,7 @@ public class EscapeRoom
 			}
 			score += game.movePlayer(px,py);
 		}
-		else if (command.equals("jump") || command.equals("jr"))
+		else if (command.equals("jump") || command.equals("jr")) //lets user jump right
 		{
 			px = 2 * m;
 			py = 0;
@@ -128,7 +128,7 @@ public class EscapeRoom
 			}
 			score += game.movePlayer(px,py);
 		}
-		else if (command.equals("jumpleft") || command.equals("jl"))
+		else if (command.equals("jumpleft") || command.equals("jl")) //lets user jump left
 		{
 			px = -2 * m;
 			py = 0;
@@ -138,7 +138,7 @@ public class EscapeRoom
 			}
 			score += game.movePlayer(px,py);
 		}
-		else if (command.equals("jumpup") || command.equals("ju"))
+		else if (command.equals("jumpup") || command.equals("ju")) //lets user jump up
 		{
 			px = 0;
 			py = -2 * m;
@@ -148,7 +148,7 @@ public class EscapeRoom
 			}
 			score += game.movePlayer(px,py);
 		}
-		else if (command.equals("jumpdown") || command.equals("jd"))
+		else if (command.equals("jumpdown") || command.equals("jd")) //lets user jump down
 		{
 			px = 0;
 			py = 2 * m;
