@@ -78,8 +78,86 @@ public class EscapeRoom
 				System.out.println("  " + cmd); //prints a single valid command
 			}
 		}
-
-      
+		else if (command.equals("right") || command.equals("r")) //lets user move right
+		{
+			py = m;
+			py = 0;
+			if (game.isTrap(px,py))
+			{
+				score += game.springTrap(px,py); 
+			}
+			score += game.movePlayer (px.py); 
+		}
+		else if (command.equals("left") || command.equals("l"))
+		{
+			px = -m;
+			py = 0;
+			if (game.isTrap(px,py))
+			{
+				score += game.springTrap(px,py);
+			}
+			score += game.movePlayer(px,py);
+		}
+		else if (command.equals("up") || command.equals("u"))
+		{
+			px = 0;
+			py = -m;
+			if (game.isTrap(px,py))
+			{
+				score += game.springTrap(px,py);
+			}
+			score += game.movePlayer(px,py);
+		}
+		else if (command.equals("down") || command.equals("d"))
+		{
+			px = 0;
+			py = m;
+			if (game.isTrap(px,py))
+			{
+				score += game.springTrap(px,py);
+			}
+			score += game.movePlayer(px,py);
+		}
+		else if (command.equals("jump") || command.equals("jr"))
+		{
+			px = 2 * m;
+			py = 0;
+			if (game.isTrap(px,py))
+			{
+				score += game.springTrap(px,py);
+			}
+			score += game.movePlayer(px,py);
+		}
+		else if (command.equals("jumpleft") || command.equals("jl"))
+		{
+			px = -2 * m;
+			py = 0;
+			if (game.isTrap(px,py))
+			{
+				score += game.springTrap(px,py);
+			}
+			score += game.movePlayer(px,py);
+		}
+		else if (command.equals("jumpup") || command.equals("ju"))
+		{
+			px = 0;
+			py = -2 * m;
+			if (game.isTrap(px,py))
+			{
+				score += game.springTrap(px,py);
+			}
+			score += game.movePlayer(px,py);
+		}
+		else if (command.equals("jumpdown") || command.equals("jd"))
+		{
+			px = 0;
+			py = 2 * m;
+			if (game.isTrap(px,py))
+			{
+				score += game.springTrap(px,py);
+			}
+			score += game.movePlayer(px,py);
+		}
     }
 
   
