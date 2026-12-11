@@ -66,115 +66,116 @@ public class EscapeRoom
     while (play)
     {
       /* TODO: get all the commands working */
-	  /* Your code here */
-		System.out.print("Enter a command: "); //prompts user to enter a command
-		String command = in.nextLine().trim().toLowerCase(); //reads, trims, and lowercases the user input
+      /* Your code here */
+      System.out.print("Enter a command: ");
+      String command = in.nextLine().trim().toLowerCase();
 
-		if (command.equals("help") || command.equals("?")) //displays valid commands
-		{
-			System.out.println("The valid commands are:"); //prints the header before the list of valid commands
-			for (String cmd: validCommands) //loops through the valid command string
-			{
-				System.out.println("  " + cmd); //prints a single valid command
-			}
-		}
-		else if (command.equals("right") || command.equals("r")) //lets user move right
-		{
-			py = m;
-			py = 0;
-			if (game.isTrap(px,py))
-			{
-				score += game.springTrap(px,py); 
-			}
-			score += game.movePlayer (px.py); 
-		}
-		else if (command.equals("left") || command.equals("l")) //lets user move left
-		{
-			px = -m;
-			py = 0;
-			if (game.isTrap(px,py))
-			{
-				score += game.springTrap(px,py);
-			}
-			score += game.movePlayer(px,py);
-		}
-		else if (command.equals("up") || command.equals("u")) //lets user move up
-		{
-			px = 0;
-			py = -m;
-			if (game.isTrap(px,py))
-			{
-				score += game.springTrap(px,py);
-			}
-			score += game.movePlayer(px,py);
-		}
-		else if (command.equals("down") || command.equals("d")) //lets user move down
-		{
-			px = 0;
-			py = m;
-			if (game.isTrap(px,py))
-			{
-				score += game.springTrap(px,py);
-			}
-			score += game.movePlayer(px,py);
-		}
-		else if (command.equals("jump") || command.equals("jr")) //lets user jump right
-		{
-			px = 2 * m;
-			py = 0;
-			if (game.isTrap(px,py))
-			{
-				score += game.springTrap(px,py);
-			}
-			score += game.movePlayer(px,py);
-		}
-		else if (command.equals("jumpleft") || command.equals("jl")) //lets user jump left
-		{
-			px = -2 * m;
-			py = 0;
-			if (game.isTrap(px,py))
-			{
-				score += game.springTrap(px,py);
-			}
-			score += game.movePlayer(px,py);
-		}
-		else if (command.equals("jumpup") || command.equals("ju")) //lets user jump up
-		{
-			px = 0;
-			py = -2 * m;
-			if (game.isTrap(px,py))
-			{
-				score += game.springTrap(px,py);
-			}
-			score += game.movePlayer(px,py);
-		}
-		else if (command.equals("jumpdown") || command.equals("jd")) //lets user jump down
-		{
-			px = 0;
-			py = 2 * m;
-			if (game.isTrap(px,py))
-			{
-				score += game.springTrap(px,py);
-			}
-			score += game.movePlayer(px,py);
-		}
-		else if (command.equals("pickup") || command.equals("p"))
-		{
-			score += game.pickupPrize();
-		}
-		else if (command.equals("replay"))
-		{
-			system.out.println("steps=" + game.getSteps() + " score=" + score);
-			score += game.replay();
-		}
-		else if (command.equals("quit") || command.equals("q"))
-		{
-			play = false;
-		}
-		else
-		{
-			score -= 5; //takes 5 points from user for invalid input
-			System.out.println("That is an invalid command. Score: " + score); //tells user new score after deduction
+      if (command.equals("help") || command.equals("?")) //displays valid commands
+      {
+        System.out.println("The valid commands are:"); //prints the header before the list of valid commands
+        for (String cmd : validCommands) //loops through the valid command string
+        {
+          System.out.println("  " + cmd); //prints a single valid command
+        }
+      }
+      else if (command.equals("right") || command.equals("r")) //lets user move right
+      {
+        px = m;
+        py = 0;
+        if (game.isTrap(px, py))
+        {
+          score += game.springTrap(px, py);
+        }
+        score += game.movePlayer(px, py);
+      }
+      else if (command.equals("left") || command.equals("l")) //lets user move left
+      {
+        px = -m;
+        py = 0;
+        if (game.isTrap(px, py))
+        {
+          score += game.springTrap(px, py);
+        }
+        score += game.movePlayer(px, py);
+      }
+      else if (command.equals("up") || command.equals("u")) //lets user move up
+      {
+        px = 0;
+        py = -m;
+        if (game.isTrap(px, py))
+        {
+          score += game.springTrap(px, py);
+        }
+        score += game.movePlayer(px, py);
+      }
+      else if (command.equals("down") || command.equals("d")) //lets user move down
+      {
+        px = 0;
+        py = m;
+        if (game.isTrap(px, py))
+        {
+          score += game.springTrap(px, py);
+        }
+        score += game.movePlayer(px, py);
+      }
+      else if (command.equals("jump") || command.equals("jr")) //lets user jump right
+      {
+        px = 2 * m;
+        py = 0;
+        if (game.isTrap(px, py))
+        {
+          score += game.springTrap(px, py);
+        }
+        score += game.movePlayer(px, py);
+      }
+      else if (command.equals("jumpleft") || command.equals("jl")) //lets user jump left
+      {
+        px = -2 * m;
+        py = 0;
+        if (game.isTrap(px, py))
+        {
+          score += game.springTrap(px, py);
+        }
+        score += game.movePlayer(px, py);
+      }
+      else if (command.equals("jumpup") || command.equals("ju")) //lets user jump up
+      {
+        px = 0;
+        py = -2 * m;
+        if (game.isTrap(px, py))
+        {
+          score += game.springTrap(px, py);
+        }
+        score += game.movePlayer(px, py);
+      }
+      else if (command.equals("jumpdown") || command.equals("jd")) //lets user jump down
+      {
+        px = 0;
+        py = 2 * m;
+        if (game.isTrap(px, py))
+        {
+          score += game.springTrap(px, py);
+        }
+        score += game.movePlayer(px, py);
+      }
+      else if (command.equals("pickup") || command.equals("p"))
+      {
+        score += game.pickupPrize();
+      }
+      else if (command.equals("replay"))
+      {
+        System.out.println("steps=" + game.getSteps() + " score=" + score);
+        score += game.replay();
+      }
+      else if (command.equals("quit") || command.equals("q"))
+      {
+        play = false;
+      }
+      else
+      {
+        score -= 5; //takes 5 points from user for invalid input
+        System.out.println("That is an invalid command. Score: " + score); //tells user new score after deduction
+      }
     }
 
   
@@ -185,5 +186,3 @@ public class EscapeRoom
     System.out.println("steps=" + game.getSteps());
   }
 }
-
-        
