@@ -158,6 +158,23 @@ public class EscapeRoom
 			}
 			score += game.movePlayer(px,py);
 		}
+		else if (command.equals("pickup") || command.equals("p"))
+		{
+			score += game.pickupPrize();
+		}
+		else if (command.equals("replay"))
+		{
+			system.out.println("steps=" + game.getSteps() + " score=" + score);
+			score += game.replay();
+		}
+		else if (command.equals("quit") || command.equals("q"))
+		{
+			play = false;
+		}
+		else
+		{
+			score -= 5; //takes 5 points from user for invalid input
+			System.out.println("That is an invalid command. Score: " + score); //tells user new score after deduction
     }
 
   
